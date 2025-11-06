@@ -35,7 +35,7 @@ public class ProductoXlsServlet extends HttpServlet {
                 out.println("<html>");
                 out.println("<head>");
                 out.println("<meta charset=\"utf-8\">");
-                out.println("<title>Listado dre Productos</title>");
+                out.println("<title>Listado de Productos</title>");
                 out.println("</head>");
                 out.println("<body>");
                 out.println("<h1>Listado de productos</h1>");

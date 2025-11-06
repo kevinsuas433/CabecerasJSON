@@ -1,0 +1,8 @@
+[
+    {"id": 1, "nombre": "Celular", "tipo": "Electrónico", "precio": 169.99},
+    {"id": 2, "nombre": "Refrigeradora", "tipo": "Electrodoméstico", "precio": 299.99},
+    {"id": 3, "nombre": "Camiseta", "tipo": "Ropa", "precio": 25.0},
+    {"id": 4, "nombre": "Zapatos", "tipo": "Ropa", "precio": 39.99},
+    {"id": 5, "nombre": "Mouse", "tipo": "Electrónico", "precio": 30.0},
+    {"id": 6, "nombre": "Lavadora", "tipo": "Electrodoméstico", "precio": 249.99}
+]
